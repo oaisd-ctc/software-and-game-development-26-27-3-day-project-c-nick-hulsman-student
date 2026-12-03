@@ -15,7 +15,6 @@ Console.WriteLine("Grass beats Water");
 
 Console.WriteLine("Water beats Fire");
 
-int cash = -9;
 
 if (cash >= 100)
 {
